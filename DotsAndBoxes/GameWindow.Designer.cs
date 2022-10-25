@@ -69,7 +69,7 @@ namespace DotsAndBoxes
             this.lblCurrentMove.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.lblCurrentMove.AutoSize = true;
             this.lblCurrentMove.Font = new System.Drawing.Font("Segoe Print", 22.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.lblCurrentMove.ForeColor = System.Drawing.Color.Crimson;
+            this.lblCurrentMove.ForeColor = System.Drawing.Color.Green;
             this.lblCurrentMove.Location = new System.Drawing.Point(243, -6);
             this.lblCurrentMove.Name = "lblCurrentMove";
             this.lblCurrentMove.Size = new System.Drawing.Size(53, 52);
@@ -81,7 +81,7 @@ namespace DotsAndBoxes
             this.lblPlayer2Score.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.lblPlayer2Score.AutoSize = true;
             this.lblPlayer2Score.Font = new System.Drawing.Font("Segoe Print", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.lblPlayer2Score.ForeColor = System.Drawing.Color.Yellow;
+            this.lblPlayer2Score.ForeColor = System.Drawing.Color.Gold;
             this.lblPlayer2Score.Location = new System.Drawing.Point(457, 4);
             this.lblPlayer2Score.Name = "lblPlayer2Score";
             this.lblPlayer2Score.Size = new System.Drawing.Size(102, 38);
@@ -93,7 +93,7 @@ namespace DotsAndBoxes
             // 
             this.lblPlayer1Score.AutoSize = true;
             this.lblPlayer1Score.Font = new System.Drawing.Font("Segoe Print", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.lblPlayer1Score.ForeColor = System.Drawing.Color.Blue;
+            this.lblPlayer1Score.ForeColor = System.Drawing.Color.Gold;
             this.lblPlayer1Score.Location = new System.Drawing.Point(111, 4);
             this.lblPlayer1Score.Name = "lblPlayer1Score";
             this.lblPlayer1Score.Size = new System.Drawing.Size(102, 38);
@@ -106,7 +106,7 @@ namespace DotsAndBoxes
             this.lblPlayer2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.lblPlayer2.AutoSize = true;
             this.lblPlayer2.Font = new System.Drawing.Font("Segoe Print", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.lblPlayer2.ForeColor = System.Drawing.Color.Gold;
+            this.lblPlayer2.ForeColor = System.Drawing.Color.Red;
             this.lblPlayer2.Location = new System.Drawing.Point(334, 7);
             this.lblPlayer2.Name = "lblPlayer2";
             this.lblPlayer2.Size = new System.Drawing.Size(95, 33);
@@ -117,7 +117,7 @@ namespace DotsAndBoxes
             // 
             this.lblPlayer1.AutoSize = true;
             this.lblPlayer1.Font = new System.Drawing.Font("Segoe Print", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.lblPlayer1.ForeColor = System.Drawing.Color.Gold;
+            this.lblPlayer1.ForeColor = System.Drawing.Color.Blue;
             this.lblPlayer1.Location = new System.Drawing.Point(10, 7);
             this.lblPlayer1.Name = "lblPlayer1";
             this.lblPlayer1.Size = new System.Drawing.Size(95, 33);

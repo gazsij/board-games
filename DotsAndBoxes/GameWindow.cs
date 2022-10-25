@@ -118,8 +118,8 @@ namespace DotsAndBoxes
             lastMoveBorderPen = new Pen(Color.Magenta, CellBorderWidth);
             previewBorderPen = new Pen(Color.LightGreen, CellBorderWidth);
 
-            player1CellBrush = new SolidBrush(lblPlayer1Score.ForeColor);
-            player2CellBrush = new SolidBrush(lblPlayer2Score.ForeColor);
+            player1CellBrush = new SolidBrush(lblPlayer1.ForeColor);
+            player2CellBrush = new SolidBrush(lblPlayer2.ForeColor);
             previewCellBrush = new SolidBrush(Color.PaleGreen);
 
             gameBoard.Paint += GameBoardOnPaint;
@@ -127,7 +127,7 @@ namespace DotsAndBoxes
             gameBoard.MouseMove += GameBoardOnMouseMove;
             gameBoard.MouseClick += GameBoardOnMouseClick;
 
-            btnRestart_Click(this, EventArgs.Empty);
+            Restart();
         }
 
         private void RedrawBoard()
@@ -231,9 +231,8 @@ namespace DotsAndBoxes
             }
         }
 
-        private void btnRestart_Click(object sender, EventArgs e)
+        private void Restart()
         {
-
             boardData = new CellState[Columns, Rows];
             Enumerable.Range(0, Columns)
                 .ToList()
@@ -413,7 +412,7 @@ namespace DotsAndBoxes
                 MessageBoxIcon.Information
             );
 
-            btnRestart_Click(this, EventArgs.Empty);
+            Restart();
 
             return true;
         }
@@ -458,29 +457,6 @@ namespace DotsAndBoxes
             if (!state.HasFlag(CellState.Right))
                 result.Add(CellState.Right);
 
-            return result;
-        }
-
-        private static List<MoveInfo> FilterMoves(CellState[,] data, int emptyBordersNum)
-        {
-            var result = new List<MoveInfo>();
-            for (var x = 0; x < Columns; x++)
-                for (var y = 0; y < Rows; y++)
-                {
-                    var borders = GetEmptyBorders(data[x, y]);
-                    if (borders.Count != emptyBordersNum) continue;
-                    foreach (var border in borders)
-                    {
-                        if (emptyBordersNum > 1)
-                        {
-                            if (border == CellState.Left && x > 0 && CountEmptyBorders(data[x - 1, y]) < emptyBordersNum) continue;
-                            if (border == CellState.Top && y > 0 && CountEmptyBorders(data[x, y - 1]) < emptyBordersNum) continue;
-                            if (border == CellState.Bottom && y < Rows - 1 && CountEmptyBorders(data[x, y + 1]) < emptyBordersNum) continue;
-                            if (border == CellState.Right && x < Columns - 1 && CountEmptyBorders(data[x + 1, y]) < emptyBordersNum) continue;
-                        }
-                        result.Add(new MoveInfo { X = x, Y = y, Border = border });
-                    }
-                }
             return result;
         }
     }
