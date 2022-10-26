@@ -40,15 +40,8 @@ namespace Connect4.Utilities
                 .ToArray();
         }
 
-        internal int GetCurrentPlayer()
-        {
-            return Moves % 2;
-        }
-
-        internal int GetOpponent()
-        {
-            return (Moves + 1) % 2;
-        }
+        internal int GetCurrentPlayer() => Moves % 2;
+        internal int GetOpponent() => (Moves + 1) % 2;
 
         internal int[] GetSearchOrder()
         {
@@ -63,7 +56,8 @@ namespace Connect4.Utilities
             return boardState[0] | boardState[1];
         }
 
-        internal long GetKey() {
+        internal long GetKey() 
+        {
             return GetMask() + boardState[GetCurrentPlayer()];
         }
 
