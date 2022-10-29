@@ -198,7 +198,7 @@ namespace Connect4
                 return false;
 
             MessageBox.Show(
-                Board.GetOpponent() == 0 ? "Player1 wins!" : "Player2 wins!",
+                $"Player{Board.GetOpponent() + 1} wins!",
                 "Game over", 
                 MessageBoxButtons.OK, 
                 MessageBoxIcon.Information

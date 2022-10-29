@@ -107,7 +107,7 @@ namespace Reversi
             this.lblPlayer2Score.ForeColor = System.Drawing.Color.Gold;
             this.lblPlayer2Score.Location = new System.Drawing.Point(457, 4);
             this.lblPlayer2Score.Name = "lblPlayer2Score";
-            this.lblPlayer2Score.Size = new System.Drawing.Size(102, 38);
+            this.lblPlayer2Score.Size = new System.Drawing.Size(33, 38);
             this.lblPlayer2Score.TabIndex = 3;
             this.lblPlayer2Score.Text = "0";
             this.lblPlayer2Score.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -119,7 +119,7 @@ namespace Reversi
             this.lblPlayer1Score.ForeColor = System.Drawing.Color.Gold;
             this.lblPlayer1Score.Location = new System.Drawing.Point(111, 4);
             this.lblPlayer1Score.Name = "lblPlayer1Score";
-            this.lblPlayer1Score.Size = new System.Drawing.Size(102, 38);
+            this.lblPlayer1Score.Size = new System.Drawing.Size(33, 38);
             this.lblPlayer1Score.TabIndex = 2;
             this.lblPlayer1Score.Text = "0";
             this.lblPlayer1Score.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -134,7 +134,7 @@ namespace Reversi
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.Name = "GameWindow";
-            this.Text = "Connect4";
+            this.Text = "Reversi";
             ((System.ComponentModel.ISupportInitialize)(this.gameBoard)).EndInit();
             this.panelControls.ResumeLayout(false);
             this.panelControls.PerformLayout();

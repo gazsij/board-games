@@ -8,19 +8,17 @@ namespace Reversi.Utilities
 {
     internal class Board
     {
-        private const int Height = 8;
-        private const int Width = 8;
+        private const int Size = 8;
 
-        public int Moves { get; set; }
-        private readonly Stack<ulong> history;
-
-        
         // Masks for east and west shift are used to prevent bitboard wraparound
         private const ulong MASK_E = 0b11111110_11111110_11111110_11111110_11111110_11111110_11111110_11111110;
         private const ulong MASK_W = 0b01111111_01111111_01111111_01111111_01111111_01111111_01111111_01111111;
 
-        private readonly ulong[] boardState;
+        public int Moves { get; set; }
+        private readonly Stack<ulong> history;
 
+        private readonly ulong[] boardState;
+        
         internal Board()
         {
             boardState = new[]
@@ -37,8 +35,8 @@ namespace Reversi.Utilities
         internal int GetOpponent() => (Moves + 1) % 2;
 
         // Methods to shift a players bitboard in one of the 8 possible directions (N,S,E,W,NW,NE,SW,SE)
-        private static ulong ShiftN(ulong bb) => bb << Height;
-        private static ulong ShiftS(ulong bb) => bb >> Height;
+        private static ulong ShiftN(ulong bb) => bb << Size;
+        private static ulong ShiftS(ulong bb) => bb >> Size;
         private static ulong ShiftE(ulong bb) => (bb & MASK_E) >> 1;
         private static ulong ShiftW(ulong bb) => (bb & MASK_W) << 1;
         private static ulong ShiftNW(ulong bb) => ShiftN(ShiftW(bb));
@@ -100,7 +98,7 @@ namespace Reversi.Utilities
 
         public int CoordsToIndex(int col, int row)
         {
-            return (Height * Width - 1) - (Width * row + col);
+            return (Size * Size - 1) - (Size * row + col);
         }
 
         private ulong GetMove(int col, int row)
